@@ -1,0 +1,6 @@
+{
+  "name": "BMI Calculator",
+  "description": "Calculate your Body Mass Index from height and weight with instant category classification, healthy range guidance, and input validation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
